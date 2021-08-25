@@ -3,7 +3,7 @@ The benefit of having his page is to capture the reasons behind not doing someth
 The notes here should be similar to issues, where a modification is prosed. 
 In addition an argument why it was not implemented must be provided. 
 
-3# Granular core interfaces/classes for model 
+## Granular core interfaces/classes for model 
 *2021.08.09*:
 As of now we have tree-like structure for base classes in data-psm, but similar is in pim model. 
 Instead we may define three separate types (human readable, interpretable and technical) and provide way to detect those types.
