@@ -3,6 +3,15 @@ The benefit of having his page is to capture the reasons behind not doing someth
 The notes here should be similar to issues, where a modification is prosed. 
 In addition an argument why it was not implemented must be provided. 
 
+
+## Adapter naming
+*2021.08.26*:
+Adapter is a class or a method that convert data from input type to output type. The name of the adapter method, or class member method must adhere to following pattern ```{from}To{To}```. For example adapter from RDF to ObjectModel should be named ```rdfToObjectModel```.
+
+## Third-party libraries
+*2021.08.26*:
+In order to use a library in this project, the library needs to maintained and adopted by several projects. This can often be indicated by number of starts and how quickly are issues resolved. Before a new library is added there should be an internal discussion. As libraries adds external dependencies it is always worth to consider implementing the same functionality within the repository; should that implementation be straightforward.
+
 ## Granular core interfaces/classes for model 
 *2021.08.09*:
 As of now we have tree-like structure for base classes in data-psm, but similar is in pim model. 
